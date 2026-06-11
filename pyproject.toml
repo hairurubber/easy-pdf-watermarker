@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easy-pdf-watermarker"
+version = "0.1.0"
+description = "Add diagonal text watermarks to PDF files with opacity and multi-line support."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "pymupdf>=1.23.0",
+]
+keywords = ["pdf", "watermark", "pymupdf"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+easy-pdf-watermarker = "easy_pdf_watermarker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/easy-pdf-watermarker"
